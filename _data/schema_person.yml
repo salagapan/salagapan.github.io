@@ -1,0 +1,53 @@
+# Structured data (schema.org Person) about you, emitted as a ProfilePage on the home page
+# by _layouts/about.liquid. Google uses this to understand who the site is about.
+# Keep it factual and consistent with your other profiles.
+# Check it at https://search.google.com/test/rich-results after changes.
+"@type": Person
+"@id": https://sankaralagapan.com/#person
+name: Sankaraleengam Alagapan
+alternateName:
+  - Sankar Alagapan
+  - S. Alagapan
+givenName: Sankaraleengam
+familyName: Alagapan
+url: https://sankaralagapan.com/
+image: https://sankaralagapan.com/assets/img/prof_pic.jpg
+email: mailto:sankar.alagapan@gatech.edu
+jobTitle: Senior Research Scientist
+description: >-
+  Neuroscientist and engineer at the Georgia Institute of Technology studying human brain network dynamics,
+  deep brain stimulation, intracranial stimulation, and interpretable machine learning for neuromodulation therapies.
+worksFor:
+  "@type": CollegeOrUniversity
+  name: Georgia Institute of Technology
+  url: https://www.gatech.edu/
+  department:
+    "@type": Organization
+    name: School of Electrical and Computer Engineering
+    url: https://ece.gatech.edu/
+alumniOf:
+  - "@type": CollegeOrUniversity
+    name: University of Florida
+  - "@type": CollegeOrUniversity
+    name: Anna University
+knowsAbout:
+  - Neuroscience
+  - Neural engineering
+  - Deep brain stimulation
+  - Treatment-resistant depression
+  - Intracranial EEG
+  - Brain stimulation
+  - Machine learning
+identifier:
+  "@type": PropertyValue
+  propertyID: ORCID
+  value: 0000-0002-2056-5450
+sameAs:
+  - https://orcid.org/0000-0002-2056-5450
+  - https://www.wikidata.org/wiki/Q64148512
+  - https://scholar.google.com/citations?user=K0dED3QAAAAJ
+  - https://ece.gatech.edu/directory/sankaraleengam-alagapan
+  - https://www.linkedin.com/in/salagapan/
+  - https://github.com/salagapan
+  - https://x.com/sankar_alagapan
+  - https://bsky.app/profile/salagapan.bsky.social
